@@ -36,4 +36,4 @@ To run the tests, run:
 go test ./...
 ```
 
-This project implements a subset of the protocol described in [RFC 2616](https://datatracker.ietf.org/doc/html/rfc2616). It requires **Go 1.27.3 or later** and **Perl** (tested with **v5.42.3**).
+This project implements a subset of the protocol described in [RFC 2616](https://datatracker.ietf.org/doc/html/rfc2616). It requires **Go 1.27.3 or later** and **Perl**.
