@@ -10,7 +10,7 @@ To start the web server, run:
 go run .
 ```
 
-The web server listens on `http://127.0.0.1:80`, handles concurrent TCP connections and supports HTTP/1.1 GET requests. It serves static files from the `www` directory and executes Perl CGI scripts from the `cgi-bin` directory.
+The server listens on `http://127.0.0.1:80`, handles concurrent TCP connections and supports HTTP/1.1 GET requests. It serves static files from the `www` directory and executes Perl CGI scripts from the `cgi-bin` directory.
 
 To request a static file, run:
 
@@ -36,4 +36,4 @@ To run the tests, run:
 go test ./...
 ```
 
-This project requires **Go 1.27.3 or later** and **Perl** (tested with **v5.42.3**).
+This project implements a subset of the protocol described in [RFC 2616](https://datatracker.ietf.org/doc/html/rfc2616). It requires **Go 1.27.3 or later** and **Perl** (tested with **v5.42.3**).
